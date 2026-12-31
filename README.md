@@ -98,3 +98,7 @@ npm run typecheck
 ```
 
 All bank data in the tests and in the built-in demo mode is fictional.
+
+## License
+
+[MIT](LICENSE)
